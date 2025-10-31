@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação disciplina automação de teste de software</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+   <h1>Avaliação disciplina automação de teste de software</h1>
+  <form>
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" name="nome" required>
+
+    <label for="ra">RA:</label>
+    <input type="text" id="ra" name="ra" required>
+
+    <label for="nascimento">Data de Nascimento:</label>
+    <div class="data-nascimento">
+        <input type="date" name="nascimento" id="nascimento">
+    </div>
+
+    <label for="curso">Curso:</label><p></p>
+    <input type="radio" name="curso" id="ADS" >
+        <label for="curso">Análise e Desenvolvimento de Sistemas</label><p></p>
+    <input type="radio" name="curso" id="SI">
+        <label for="curso">Sistemas de Informação</label>
+    <div id="Conteudo">
+        <label for="aproveitamento">Aproveitamento do conteúdo:</label>
+        <input type="range" name="aproveitamento" id="aproveitamento" min="0" max="10">
+                <h3><output id="value"></output></h3>
+    </div>
+    <label for="opniao"><h3>Sugestões de melhoria próximas turmas</h3></label>
+    <input type="text" name="opniao" id="opniao">
+    <input type="submit" value="Envio">
+  </form>
+</body>
+
+<script>
+
+    const slider = document.getElementById("aproveitamento");
+    const valueOutput = document.getElementById("value");
+    slider.addEventListener("input", () => {
+      valueOutput.textContent = slider.value;
+    });
+
+</script>
+</html>
